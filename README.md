@@ -47,12 +47,12 @@ Supported operators are `|` (choice), `*` (zero or more), `+` (one or more), `?`
 
 | Language | Pattern | Accept | Reject |
 |---|---|---|---|
-| Binary strings ending in `01` | `(0|1)*01` | `1101` | `1010` |
-| Binary strings containing `101` | `(0|1)*101(0|1)*` | `00101` | `1100` |
+| Binary strings ending in `01` | `(0\|1)*01` | `1101` | `1010` |
+| Binary strings containing `101` | `(0\|1)*101(0\|1)*` | `00101` | `1100` |
 | Even number of `0`s | `(1*01*0)*1*` | `1010` | `1000` |
 | Strings in `a*b*` | `a*b*` | `aabbb` | `aba` |
-| Starts with `1` | `1(0|1)*` | `1010` | `0110` |
-| No consecutive `0`s | `(1|01)*(0|ε)` | `10101` | `1001` |
+| Starts with `1` | `1(0\|1)*` | `1010` | `0110` |
+| No consecutive `0`s | `(1\|01)*(0\|ε)` | `10101` | `1001` |
 | Number of `1`s divisible by 3 | `0*(10*10*10*)*` | `10101` | `110` |
 
 Run the included smoke checks with `node tests/smoke.js`.
