@@ -57,3 +57,5 @@ Supported operators are `|` (choice), `*` (zero or more), `+` (one or more), `?`
 
 Run the included smoke checks with `node tests/smoke.js`.
 
+[Open the live Automata Lab app](https://automata-lab-ceufppjxpurzwfhvhroiyr.streamlit.app/)
+
